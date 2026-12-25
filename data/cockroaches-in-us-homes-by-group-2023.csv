@@ -1,0 +1,22 @@
+category,group,occupied_homes,sample,any_signs_pct,any_signs_moe,any_signs_homes,weekly_or_daily_pct,weekly_or_daily_moe,daily_pct,daily_moe
+tenure,Owner-occupied,86852745,28192,8.5,0.5,7424000,1.4,0.2,0.7,0.1
+tenure,Renter-occupied,46378032,20335,17.9,0.7,8304000,6.1,0.4,3.8,0.3
+home_type,Detached house,85260536,27640,8.8,0.5,7490000,1.6,0.2,0.8,0.1
+home_type,Attached house,8160578,3461,10.9,1.1,892000,2.5,0.5,1.2,0.3
+home_type,Apartment building,32568555,15414,19.3,0.8,6301000,6.6,0.4,4.3,0.3
+home_type,Mobile home,7160124,1987,14.6,1.9,1044000,4.9,0.9,3,0.7
+year_built,Before 1950,21851526,7796,11.4,0.8,2486000,3.6,0.4,2.2,0.3
+year_built,1950-1979,44885416,16985,13.2,0.7,5934000,3.7,0.3,2.1,0.2
+year_built,1980-1999,33706369,12572,12.7,0.6,4294000,3.1,0.3,1.7,0.2
+year_built,2000 or later,32787467,11174,9.2,0.7,3014000,1.8,0.2,1,0.2
+water_leak_from_inside,Yes,11214516,4196,22.8,1.3,2553000,7.9,0.8,4.6,0.6
+water_leak_from_inside,No,122016261,44331,10.8,0.4,13174000,2.6,0.2,1.5,0.1
+census_division,New England,6200052,3082,2.7,0.5,167000,1,0.3,0.7,0.3
+census_division,Middle Atlantic,17084046,5427,11.4,0.8,1950000,3.9,0.5,2.7,0.4
+census_division,East North Central,19704032,7063,3,0.4,584000,1.1,0.2,0.6,0.2
+census_division,West North Central,9047801,1904,3,0.9,276000,1.1,0.6,0.6,0.4
+census_division,South Atlantic,27050273,9768,19.3,1.5,5209000,4.1,0.4,2.1,0.3
+census_division,East South Central,8161973,1988,11.6,1.8,947000,2.8,0.7,1.4,0.5
+census_division,West South Central,16101414,6232,24.1,1.4,3888000,5.8,0.7,3.3,0.4
+census_division,Mountain,10163127,3236,7.7,1.2,787000,1.5,0.4,0.9,0.3
+census_division,Pacific,19718059,9827,9.7,0.8,1920000,3.1,0.3,1.9,0.2

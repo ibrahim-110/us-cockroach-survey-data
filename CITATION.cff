@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+type: dataset
+title: "Cockroaches in US homes, 2023: national, metro and housing group estimates"
+authors:
+  - name: "PestSorted"
+    website: "https://pestsorted.com"
+date-released: 2026-12-25
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://pestsorted.com/guides/cockroach-statistics-by-metro"
+keywords:
+  - cockroaches
+  - American Housing Survey
+  - housing
+  - pests
