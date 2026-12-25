@@ -9,6 +9,7 @@ date-released: 2026-12-25
 version: "1.0.0"
 license: CC-BY-4.0
 url: "https://pestsorted.com/guides/cockroach-statistics-by-metro"
+doi: 10.5281/zenodo.25629933
 keywords:
   - cockroaches
   - American Housing Survey

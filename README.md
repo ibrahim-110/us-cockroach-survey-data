@@ -58,6 +58,8 @@ The tables are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/
 
 > PestSorted. Cockroach statistics by metro: 2023 American Housing Survey analysis. 2026. https://pestsorted.com/guides/cockroach-statistics-by-metro
 
+The files are also archived on Zenodo: [doi.org/10.5281/zenodo.25629933](https://doi.org/10.5281/zenodo.25629933)
+
 ## Who made this
 
 [PestSorted](https://pestsorted.com) is a US referral service that connects callers with independent pest control companies and may be paid for calls. It is not a pest control company.
